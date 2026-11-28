@@ -35,6 +35,15 @@ const CARDS = [
   { slug: 'loop-engineering', glyph: 'while (!done)', kicker: 'luigibifulco.it — agentic ai', h1: 150, h2: 190 },
   { slug: 'migrare-tanstack-table-v9', glyph: 'v8 → v9', kicker: 'luigibifulco.it — tanstack table', h1: 15, h2: 45 },
   { slug: 'algorave-strudel', glyph: '"bd*4"', kicker: 'luigibifulco.it — algorave & strudel', h1: 320, h2: 230 },
+  { slug: 'pragmatic-programmer-1-filosofia-pragmatica', glyph: '#1 · philosophy', kicker: 'the pragmatic programmer in 9 parti', h1: 20, h2: 40, small: true },
+  { slug: 'pragmatic-programmer-2-approccio-pragmatico', glyph: '#2 · ETC', kicker: 'the pragmatic programmer in 9 parti', h1: 40, h2: 60 },
+  { slug: 'pragmatic-programmer-3-strumenti-di-base', glyph: '#3 · $ tools', kicker: 'the pragmatic programmer in 9 parti', h1: 140, h2: 165 },
+  { slug: 'pragmatic-programmer-4-paranoia-pragmatica', glyph: '#4 · assert()', kicker: 'the pragmatic programmer in 9 parti', h1: 0, h2: 25 },
+  { slug: 'pragmatic-programmer-5-piegarsi-o-spezzarsi', glyph: '#5 · decouple', kicker: 'the pragmatic programmer in 9 parti', h1: 265, h2: 295 },
+  { slug: 'pragmatic-programmer-6-concorrenza', glyph: '#6 · concurrency', kicker: 'the pragmatic programmer in 9 parti', h1: 190, h2: 215, small: true },
+  { slug: 'pragmatic-programmer-7-mentre-scrivi-codice', glyph: '#7 · refactor', kicker: 'the pragmatic programmer in 9 parti', h1: 120, h2: 150 },
+  { slug: 'pragmatic-programmer-8-prima-del-progetto', glyph: '#8 · requirements', kicker: 'the pragmatic programmer in 9 parti', h1: 210, h2: 240, small: true },
+  { slug: 'pragmatic-programmer-9-progetti-pragmatici', glyph: '#9 · ship it', kicker: 'the pragmatic programmer in 9 parti', h1: 330, h2: 15 },
 ];
 
 const html = ({ glyph, kicker, h1, h2, small }) => `<!doctype html>
