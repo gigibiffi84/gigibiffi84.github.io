@@ -8,7 +8,7 @@ translationKey: "pragmatic-programmer-1-filosofia-pragmatica"
 headerImage: "/images/pragmatic-programmer-1-filosofia-pragmatica/header.jpg"
 ---
 
-Inizio una serie in 9 parti su un libro che secondo me ogni sviluppatore dovrebbe leggere almeno una volta: **The Pragmatic Programmer** di Andrew Hunt e David Thomas (1999, seconda edizione nel 2019). Non insegna un linguaggio, né un framework, né l'architettura del momento. Insegna una cosa più rara: **ragionare e lavorare da professionista**.
+Inizio una serie in 9 parti su un libro che secondo me ogni sviluppatore dovrebbe leggere almeno una volta: **The Pragmatic Programmer** di Andrew Hunt e David Thomas (1999, seconda edizione nel 2019). Non è legato a un linguaggio, a un framework o all'architettura del momento. Parla di come **ragionare e lavorare da professionista**.
 
 La prima parte del libro si chiama *Una filosofia pragmatica*, e contiene sei idee. Nessuna è tecnica. Tutte cambiano il modo in cui scrivi codice.
 
@@ -20,7 +20,7 @@ Il backup non c'era? Il requisito era ambiguo? Va bene, succede. Ma prima di and
 
 #### 2. Teoria delle finestre rotte
 
-Un piccolo difetto lasciato nel codice — codice brutto, un hack, un bug noto — invita al degrado generale. Se in un file c'è già un `// TODO: sistemare` di tre anni fa, il prossimo che passa si sentirà autorizzato ad aggiungerne un altro.
+Un piccolo difetto lasciato nel codice (codice brutto, un hack, un bug noto) invita al degrado generale. Se in un file c'è già un `// TODO: sistemare` di tre anni fa, il prossimo che passa si sentirà autorizzato ad aggiungerne un altro.
 
 La regola è semplice: **sistemalo subito, o almeno segnalalo**. Per me è la più difficile da applicare ogni giorno, perché una finestra rotta "solo per oggi" resta lì per mesi. E nessuno ricorda chi l'ha rotta.
 

@@ -6,16 +6,15 @@ tags: ["pragmatic-programmer", "libri", "software-engineering", "design", "dry"]
 lang: it
 translationKey: "pragmatic-programmer-2-approccio-pragmatico"
 headerImage: "/images/pragmatic-programmer-2-approccio-pragmatico/header.jpg"
-hidden: true
 ---
 
 Seconda parte della serie su **The Pragmatic Programmer** di Hunt e Thomas. Se [la prima](/blog/pragmatic-programmer-1-filosofia-pragmatica/) parlava di atteggiamento, questa parla di design. E se dovessi scegliere un solo principio da tutto il libro, sceglierei il primo di questo capitolo.
 
-#### 1. ETC — Easier To Change
+#### 1. ETC: Easier To Change
 
-**Un buon design è quello che rende il codice più facile da cambiare.** Tutto qui. È il principio alla base di quasi tutti gli altri: disaccoppiamento, single responsibility, buoni nomi… sono tutti modi diversi di rendere il codice più facile da cambiare.
+**Un buon design è quello che rende il codice più facile da cambiare.** Tutto qui. È il principio alla base di quasi tutti gli altri: disaccoppiamento, single responsibility e buoni nomi servono a questo.
 
-Il bello di ETC è che non è una regola, è una domanda da farsi a ogni decisione: *questa scelta renderà il prossimo cambiamento più facile o più difficile?* Quando non sai rispondere, scegli la strada che lascia più porte aperte.
+ETC si usa come una domanda da farsi a ogni decisione: *questa scelta renderà il prossimo cambiamento più facile o più difficile?* Quando non sai rispondere, scegli la strada che lascia più porte aperte.
 
 #### 2. DRY — Don't Repeat Yourself
 
@@ -39,7 +38,7 @@ I componenti devono essere **indipendenti**: cambiarne uno non deve rompere gli 
 
 #### 5. Proiettili traccianti
 
-Costruisci subito uno **scheletro minimo ma funzionante** che attraversi tutto il sistema — UI, API, database, deploy — e poi lo arricchisci. Come i proiettili traccianti di notte: vedi subito dove stai colpendo e correggi il tiro.
+Costruisci subito uno **scheletro minimo ma funzionante** che attraversi tutto il sistema (UI, API, database, deploy) e poi lo arricchisci. Come i proiettili traccianti di notte: vedi subito dove stai colpendo e correggi il tiro.
 
 Il dettaglio che spesso si perde: un proiettile tracciante **non è un prototipo**. Il prototipo lo butti, dopo averne imparato qualcosa. Il tracciante lo tieni e lo fai crescere.
 
@@ -55,6 +54,6 @@ Impara a stimare e **affina le stime man mano che il progetto avanza**. E usa le
 
 Quasi tutto in questo capitolo è ETC declinato in modi diversi: non duplicare la conoscenza, tieni i pezzi indipendenti, non chiuderti porte, vedi subito dove stai andando. **Il codice che non si può cambiare è già legacy, anche se l'hai scritto ieri.**
 
-Nella prossima parte: [Gli strumenti di base](/blog/pragmatic-programmer-3-strumenti-di-base/), con il testo semplice, la shell e il celebre «select non è rotto».
+Nella prossima parte: *Gli strumenti di base*, con il testo semplice, la shell e il celebre «select non è rotto».
 
 Quale di questi principi vedi violato più spesso nel tuo progetto?

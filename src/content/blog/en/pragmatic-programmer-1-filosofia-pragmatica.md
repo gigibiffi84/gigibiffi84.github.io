@@ -8,7 +8,7 @@ translationKey: "pragmatic-programmer-1-filosofia-pragmatica"
 headerImage: "/images/pragmatic-programmer-1-filosofia-pragmatica/header.jpg"
 ---
 
-I'm starting a 9-part series on a book I think every developer should read at least once: **The Pragmatic Programmer** by Andrew Hunt and David Thomas (1999, second edition in 2019). It doesn't teach a language, a framework or the architecture of the month. It teaches something rarer: **how to think and work like a professional**.
+I'm starting a 9-part series on a book I think every developer should read at least once: **The Pragmatic Programmer** by Andrew Hunt and David Thomas (1999, second edition in 2019). It isn't tied to a language, a framework or the architecture of the month. It's about **how to think and work like a professional**.
 
 The first part of the book is called *A Pragmatic Philosophy*, and it holds six ideas. None of them is technical. All of them change the way you write code.
 
@@ -20,7 +20,7 @@ There was no backup? The requirement was ambiguous? Fine, it happens. But before
 
 #### 2. The broken windows theory
 
-A small defect left in the code — ugly code, a hack, a known bug — invites general decay. If a file already has a three-year-old `// TODO: fix this`, the next person to pass by will feel entitled to add another one.
+A small defect left in the code (ugly code, a hack, a known bug) invites general decay. If a file already has a three-year-old `// TODO: fix this`, the next person to pass by will feel entitled to add another one.
 
 The rule is simple: **fix it right away, or at least flag it**. For me it's the hardest one to apply every day, because a broken window "just for today" stays there for months. And nobody remembers who broke it.
 

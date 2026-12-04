@@ -6,16 +6,15 @@ tags: ["pragmatic-programmer", "books", "software-engineering", "design", "dry"]
 lang: en
 translationKey: "pragmatic-programmer-2-approccio-pragmatico"
 headerImage: "/images/pragmatic-programmer-2-approccio-pragmatico/header.jpg"
-hidden: true
 ---
 
 Part two of the series on **The Pragmatic Programmer** by Hunt and Thomas. If [the first one](/en/blog/pragmatic-programmer-1-filosofia-pragmatica/) was about attitude, this one is about design. And if I had to pick a single principle from the whole book, I'd pick the first one in this chapter.
 
-#### 1. ETC — Easier To Change
+#### 1. ETC: Easier To Change
 
-**Good design is design that makes code easier to change.** That's it. It's the principle underneath almost all the others: decoupling, single responsibility, good names… they're all different ways of making code easier to change.
+**Good design is design that makes code easier to change.** That's it. It's the principle underneath almost all the others: decoupling, single responsibility and good names all serve it.
 
-The beauty of ETC is that it isn't a rule, it's a question to ask at every decision: *will this choice make the next change easier or harder?* When you can't answer, pick the path that leaves more doors open.
+ETC works as a question to ask at every decision: *will this choice make the next change easier or harder?* When you can't answer, pick the path that leaves more doors open.
 
 #### 2. DRY — Don't Repeat Yourself
 
@@ -39,7 +38,7 @@ Components must be **independent**: changing one must not break the others. The 
 
 #### 5. Tracer bullets
 
-Build a **minimal but working skeleton** right away, one that goes through the whole system — UI, API, database, deploy — and then flesh it out. Like tracer rounds at night: you immediately see where you're hitting and adjust your aim.
+Build a **minimal but working skeleton** right away, one that goes through the whole system (UI, API, database, deploy) and then flesh it out. Like tracer rounds at night: you immediately see where you're hitting and adjust your aim.
 
 The detail that often gets lost: a tracer bullet **is not a prototype**. You throw a prototype away after learning from it. You keep the tracer and grow it.
 
@@ -55,6 +54,6 @@ Learn to estimate and **refine your estimates as the project moves forward**. An
 
 Almost everything in this chapter is ETC in different shapes: don't duplicate knowledge, keep pieces independent, don't close doors, see right away where you're going. **Code that can't be changed is already legacy, even if you wrote it yesterday.**
 
-In the next part: [The Basic Tools](/en/blog/pragmatic-programmer-3-strumenti-di-base/), with plain text, the shell and the famous "select isn't broken".
+In the next part: *The Basic Tools*, with plain text, the shell and the famous "select isn't broken".
 
 Which of these principles do you see violated most often in your project?
