@@ -25,8 +25,8 @@ const { lang } = Astro.props;
     playsinline
     preload="metadata"
     aria-hidden="true"
-    data-wide="/video/BlogIntro-16x9.mp4"
-    data-tall="/video/BlogIntro-9x16.mp4"
+    data-wide={`/video/BlogIntro-16x9${lang === 'en' ? '-en' : ''}.mp4`}
+    data-tall={`/video/BlogIntro-9x16${lang === 'en' ? '-en' : ''}.mp4`}
   ></video>
 </section>
 
