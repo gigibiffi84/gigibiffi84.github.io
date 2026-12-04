@@ -17,9 +17,48 @@ const { lang } = Astro.props;
       ? 'Progettare software significa togliere il superfluo. Riflessioni pratiche su linguaggi, ecosistemi e idee che resistono al tempo.'
       : 'Designing software means removing the superfluous. Practical reflections on languages, ecosystems, and ideas that stand the test of time.'}
   </p>
+  <video
+    class="intro"
+    autoplay
+    muted
+    loop
+    playsinline
+    preload="metadata"
+    aria-hidden="true"
+    data-wide="/video/BlogIntro-16x9.mp4"
+    data-tall="/video/BlogIntro-9x16.mp4"
+  ></video>
 </section>
 
+<script>
+  // Carica solo il file adatto allo schermo (16:9 desktop, 9:16 mobile)
+  const v = document.querySelector<HTMLVideoElement>('video.intro');
+  if (v) {
+    const tall = window.matchMedia('(max-width: 600px)').matches;
+    v.src = (tall ? v.dataset.tall : v.dataset.wide) ?? '';
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      v.removeAttribute('autoplay');
+      v.loop = false;
+    } else {
+      v.play().catch(() => {});
+    }
+  }
+</script>
+
 <style>
+  .intro {
+    display: block;
+    width: 100%;
+    margin-top: 2.5rem;
+    aspect-ratio: 16 / 9;
+    border: 1px solid var(--border, #3a352e);
+    border-radius: 10px;
+    background: #12110d;
+  }
+  @media (max-width: 600px) {
+    .intro { aspect-ratio: 9 / 16; max-height: 70vh; width: auto; margin-inline: auto; }
+  }
+
   .hero {
     padding: 5.5rem 0 4.5rem;
   }
