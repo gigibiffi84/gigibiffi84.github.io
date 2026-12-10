@@ -1,12 +1,11 @@
 ---
 title: "The Pragmatic Programmer #3 — The Basic Tools"
 description: "Part three of the series on The Pragmatic Programmer: plain text, the shell and your editor, version control, debugging and the engineering daybook"
-date: 2026-11-28T12:53:00+01:00
+date: 2026-12-10T10:55:00+01:00
 tags: ["pragmatic-programmer", "books", "software-engineering", "debugging", "tools"]
 lang: en
 translationKey: "pragmatic-programmer-3-strumenti-di-base"
 headerImage: "/images/pragmatic-programmer-3-strumenti-di-base/header.jpg"
-hidden: true
 ---
 
 Part three of the series on **The Pragmatic Programmer**. After [design](/en/blog/pragmatic-programmer-2-approccio-pragmatico/), the book goes down a level and talks about the tools of the trade. A craftsperson knows their tools so well they stop thinking about them; a developer should do the same.
@@ -28,7 +27,7 @@ The same goes for your editor: pick one and really learn it. Every time you reac
 
 #### 3. Version control
 
-**Always. For everything.** Not just code: configuration, scripts, documentation, even personal notes. Version control is a time machine and a safety net: it lets you experiment without fear, because you can always go back.
+**Always. For everything.** Not just code: configuration, scripts, documentation, even personal notes. It lets you experiment without fear, because you can always go back.
 
 #### 4. Debugging
 
@@ -44,11 +43,11 @@ And then there's my favourite: **"select isn't broken"**. When something doesn't
 
 Use **scripting languages** to manipulate text: generate repetitive code, transform data, pull information out of logs. A small script pays for itself the second time you use it.
 
-And keep an **engineering daybook**: a place to jot down ideas, problems, decisions, weird commands that worked. I recommend it to everyone: it's the memory your brain doesn't have. Six months from now, when the same error comes back, you'll thank yourself.
+And keep an **engineering daybook**: a place to jot down ideas, problems, decisions, weird commands that worked. I recommend it to everyone. Six months from now, when the same error comes back, the command that fixed it will be in there.
 
 #### The takeaway
 
-The basic tools aren't glamorous: text, shell, editor, git, a notebook. But they multiply everything else. **The better you know them, the less you think about them, and the more headroom you have for the real problem.**
+Text, shell, editor, git, a notebook: nothing glamorous, but you use them every day. **The better you know them, the less you think about them, and the more headroom you have for the real problem.**
 
 In the next part: [Pragmatic Paranoia](/en/blog/pragmatic-programmer-4-paranoia-pragmatica/), or how to program knowing that nobody writes perfect code.
 

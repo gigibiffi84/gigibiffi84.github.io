@@ -1,12 +1,11 @@
 ---
 title: "The Pragmatic Programmer #3 — Gli strumenti di base"
 description: "Terza parte della serie su The Pragmatic Programmer: testo semplice, shell ed editor, controllo di versione, debugging e il diario tecnico"
-date: 2026-11-28T12:53:00+01:00
+date: 2026-12-10T10:55:00+01:00
 tags: ["pragmatic-programmer", "libri", "software-engineering", "debugging", "strumenti"]
 lang: it
 translationKey: "pragmatic-programmer-3-strumenti-di-base"
 headerImage: "/images/pragmatic-programmer-3-strumenti-di-base/header.jpg"
-hidden: true
 ---
 
 Terza parte della serie su **The Pragmatic Programmer**. Dopo [il design](/blog/pragmatic-programmer-2-approccio-pragmatico/), il libro scende di un livello e parla degli attrezzi del mestiere. Un artigiano conosce i suoi strumenti al punto da non pensarci più; uno sviluppatore dovrebbe fare lo stesso.
@@ -28,7 +27,7 @@ Lo stesso vale per l'editor: scegline uno e imparalo davvero. Ogni volta che all
 
 #### 3. Controllo di versione
 
-**Sempre. Per tutto.** Non solo il codice: configurazioni, script, documentazione, persino le note personali. Il controllo di versione è una macchina del tempo e una rete di sicurezza: ti permette di sperimentare senza paura, perché puoi sempre tornare indietro.
+**Sempre. Per tutto.** Non solo il codice: configurazioni, script, documentazione, persino le note personali. Ti permette di sperimentare senza paura, perché puoi sempre tornare indietro.
 
 #### 4. Debugging
 
@@ -44,11 +43,11 @@ E poi c'è la mia preferita: **«select non è rotto»**. Quando qualcosa non fu
 
 Usa i **linguaggi di scripting** per manipolare il testo: generare codice ripetitivo, trasformare dati, estrarre informazioni dai log. Un piccolo script ripaga il tempo speso alla seconda volta che lo usi.
 
-E tieni un **diario tecnico**: un posto dove annotare idee, problemi, decisioni, comandi strani che hanno funzionato. Lo consiglio a chiunque: è la memoria che il tuo cervello non ha. Fra sei mesi, quando lo stesso errore tornerà, ringrazierai te stesso.
+E tieni un **diario tecnico**: un posto dove annotare idee, problemi, decisioni, comandi strani che hanno funzionato. Lo consiglio a chiunque. Fra sei mesi, quando lo stesso errore tornerà, lì dentro troverai il comando che l'ha risolto.
 
 #### Il takeaway
 
-Gli strumenti di base non sono glamour: testo, shell, editor, git, un quaderno. Ma moltiplicano tutto il resto. **Più li conosci, meno ci pensi, e più testa ti resta per il problema vero.**
+Testo, shell, editor, git, un quaderno: niente di glamour, ma ci lavori ogni giorno. **Più li conosci, meno ci pensi, e più testa ti resta per il problema vero.**
 
 Nella prossima parte: [Paranoia pragmatica](/blog/pragmatic-programmer-4-paranoia-pragmatica/), ovvero come programmare sapendo che nessuno scrive codice perfetto.
 
